@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carl Cedric E. Agad | Portfolio</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main Navigation">
+            <a href="#home" class="logo">Ced</a>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-controls">
+                <button type="button" id="theme-toggle" class="theme-btn" aria-label="Toggle color theme" title="Toggle light or dark mode">
+                    Light Mode
+                </button>
+                <button type="button" id="mobile-menu-btn" class="menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+                    &#9776;
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero container">
+            <div class="hero-content">
+                <p class="eyebrow" id="greeting-text">Welcome to My Portfolio Website!</p>
+                <h1 class="hero-title">Carl Cedric E. Agad</h1>
+                <p class="hero-subtitle">Hello! I am Carl Cedric E. Agad, an aspiring web developer.</p>
+                <p class="hero-description">
+                    I am a 3rd Year BSIT student at the Polytechnic University of the Philippines, eager to learn and gain more practical knowledge in web development, database administration, and cloud technology.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">View My Projects</a>
+                    <a href="#contact" class="btn btn-outline">Get In Touch</a>
+                </div>
+            </div>
+
+            <div class="hero-image-wrapper">
+                <div class="profile-frame">
+                    <img src="portfoliopic.jpg" alt="Profile photo of Carl Cedric E. Agad" class="profile-img">
+                </div>
+                <div class="profile-accent-ring" aria-hidden="true"></div>
+            </div>
+        </section>
+
+        <section id="about" class="section container">
+            <h2 class="section-heading">
+                <span class="section-number">01.</span> About Me
+            </h2>
+
+            <div class="about-grid">
+                <article class="card">
+                    <h3>Personal Background</h3>
+                    <p>
+                        I am Carl Cedric E. Agad, a third-year Bachelor of Science in Information Technology student. I enjoy turning classroom concepts into practical, working web applications and database systems.
+                    </p>
+                    <p>
+                        Whether I am building front-end interfaces, organizing relational databases, or serving in a quality assurance role on group projects, I value clear structure, clean visual design, and reliable results.
+                    </p>
+                </article>
+
+                <article class="card">
+                    <h3>Educational Background</h3>
+                    <div class="edu-item">
+                        <p class="mono-date">2024 &ndash; Current</p>
+                        <h4>Bachelor of Science in Information Technology</h4>
+                        <p class="muted">Polytechnic University of the Philippines</p>
+                    </div>
+                    <div class="edu-item">
+                        <p class="mono-date">2019 &ndash; 2024</p>
+                        <h4>Science, Technology, Engineering, and Mathematics (STEM)</h4>
+                        <p class="muted">Arellano University &ndash; Apolinario Mabini Campus</p>
+                    </div>
+                </article>
+
+                <article class="card">
+                    <h3>Hobbies &amp; Interests</h3>
+                    <ul class="styled-list">
+                        <li>Designing responsive web layouts and exploring UI usability</li>
+                        <li>Editing graphics and project assets in Adobe Photoshop</li>
+                        <li>Building practical database apps and low-code mobile prototypes</li>
+                        <li>PC gaming, including tactical shooters and strategy RPGs</li>
+                        <li>Optimizing hardware, software setups, and everyday workflows</li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <h3>Goals &amp; Ambitions</h3>
+                    <ol class="styled-list ordered">
+                        <li>Strengthen core skills in HTML, CSS, JavaScript, PHP, and MySQL</li>
+                        <li>Successfully defend and deploy my capstone system, BantayLungsod</li>
+                        <li>Earn additional cloud computing and systems integration certifications</li>
+                        <li>Land an IT or web development internship to gain real-world experience</li>
+                        <li>Grow into a dependable full-stack developer building community-focused tools</li>
+                    </ol>
+                </article>
+            </div>
+        </section>
+
+        <section id="skills" class="section container">
+            <h2 class="section-heading">
+                <span class="section-number">02.</span> Skills &amp; Competencies
+            </h2>
+
+            <div class="skills-grid">
+                <div class="card">
+                    <h3>Technical Skills</h3>
+                    <ul class="skill-bars">
+                        <li>
+                            <div class="skill-label">
+                                <span>HTML5 (Semantic Structure)</span>
+                                <span>90%</span>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="width: 90%;"></div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="skill-label">
+                                <span>CSS3 (Layouts &amp; Styling)</span>
+                                <span>85%</span>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="width: 85%;"></div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="skill-label">
+                                <span>JavaScript (DOM &amp; Events)</span>
+                                <span>70%</span>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="width: 70%;"></div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="skill-label">
+                                <span>PHP, MySQL &amp; XAMPP</span>
+                                <span>80%</span>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="width: 80%;"></div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="skill-label">
+                                <span>Cloud Basics, GitHub &amp; Vercel</span>
+                                <span>75%</span>
+                            </div>
+                            <div class="progress-track">
+                                <div class="progress-fill" style="width: 75%;"></div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3>Soft Skills &amp; Tools</h3>
+                    <ul class="styled-list">
+                        <li><strong>Communication Skills:</strong> Clear documentation, presentations, and team coordination</li>
+                        <li><strong>Problem Solving:</strong> Debugging web layouts, SQL queries, and workflow errors</li>
+                        <li><strong>Quality Assurance:</strong> Testing features and reviewing team deliverables</li>
+                        <li><strong>Database Tools:</strong> MySQL Workbench, phpMyAdmin, backups, and views</li>
+                        <li><strong>Prototyping &amp; Media:</strong> AppSheet mobile apps and Adobe Photoshop</li>
+                        <li><strong>Time Management:</strong> Organizing technical notes and meeting academic deadlines</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="table-wrapper">
+                <table class="skills-table">
+                    <caption>Overview of Core Technical and Professional Skills</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Category</th>
+                            <th scope="col">Skill</th>
+                            <th scope="col">Tools / Application</th>
+                            <th scope="col">Proficiency</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Web Development</td>
+                            <td>HTML</td>
+                            <td>Semantic tags, forms, tables, accessibility</td>
+                            <td>Advanced Beginner</td>
+                        </tr>
+                        <tr>
+                            <td>Web Development</td>
+                            <td>CSS</td>
+                            <td>External stylesheets, Flexbox, Grid, responsive design</td>
+                            <td>Intermediate</td>
+                        </tr>
+                        <tr>
+                            <td>Web Development</td>
+                            <td>JavaScript</td>
+                            <td>Form validation, alerts, DOM manipulation, theme toggles</td>
+                            <td>Developing</td>
+                        </tr>
+                        <tr>
+                            <td>Backend &amp; Data</td>
+                            <td>PHP &amp; MySQL</td>
+                            <td>CRUD web apps, XAMPP, MySQL Workbench, phpMyAdmin</td>
+                            <td>Intermediate</td>
+                        </tr>
+                        <tr>
+                            <td>Cloud &amp; Hosting</td>
+                            <td>Cloud &amp; Deployment</td>
+                            <td>IBM Cloud fundamentals, GitHub, Vercel</td>
+                            <td>Foundational</td>
+                        </tr>
+                        <tr>
+                            <td>Soft Skills</td>
+                            <td>Communication Skills</td>
+                            <td>Group reports, technical talks, QA feedback</td>
+                            <td>Strong</td>
+                        </tr>
+                        <tr>
+                            <td>Soft Skills</td>
+                            <td>Problem Solving</td>
+                            <td>Troubleshooting code, database recovery, workflow logic</td>
+                            <td>Strong</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="projects" class="section container">
+            <h2 class="section-heading">
+                <span class="section-number">03.</span> Projects &amp; Gallery
+            </h2>
+            <p class="section-intro">
+                A collection of my academic projects, sample systems, and earned certifications.
+            </p>
+
+            <div class="gallery-grid">
+                <figure class="gallery-card">
+                    <div class="gallery-img-box cert-box">
+                        <img src="cloudcert.jpg" alt="Cognitive Class Introduction to Cloud Certificate for Carl Cedric E. Agad" class="gallery-img cert-img">
+                    </div>
+                    <figcaption class="gallery-caption">
+                        <p class="mono-date">Certificate &bull; October 20, 2026</p>
+                        <h3>Introduction to Cloud (CC0101EN)</h3>
+                        <p>
+                            Completed via CognitiveClass.ai, powered by IBM Developer Skills Network.
+                        </p>
+                        <div class="tag-row">
+                            <span class="tag">Cloud Computing</span>
+                            <span class="tag">IBM</span>
+                        </div>
+                        <a href="https://courses.cognitiveclass.ai/certificates/f2f9275c8bc04ea994b86f3ebb62579d" target="_blank" rel="noopener noreferrer" class="card-link">
+                            Verify Certificate &rarr;
+                        </a>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-card">
+                    <div class="gallery-img-box">
+                        <img src="https://placehold.co/640x400/112240/64ffda.png?text=BantayLungsod%0AGIS+Crime+Mapping+System" alt="BantayLungsod GIS crime reporting and hotspot mapping project preview" class="gallery-img">
+                    </div>
+                    <figcaption class="gallery-caption">
+                        <p class="mono-date">Capstone Research Study &bull; 2026</p>
+                        <h3>BantayLungsod</h3>
+                        <p>
+                            A proposed GIS-based crime reporting and hotspot mapping platform connecting citizen reports with municipal police verification.
+                        </p>
+                        <div class="tag-row">
+                            <span class="tag">GIS Mapping</span>
+                            <span class="tag">Database ERD</span>
+                            <span class="tag">System Design</span>
+                        </div>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-card">
+                    <div class="gallery-img-box">
+                        <img src="https://placehold.co/640x400/112240/64ffda.png?text=EyeSpy%0AOnline+Exam+Monitoring" alt="EyeSpy online exam anti-cheating and monitoring web application preview" class="gallery-img">
+                    </div>
+                    <figcaption class="gallery-caption">
+                        <p class="mono-date">Web Application &bull; 2026</p>
+                        <h3>EyeSpy Exam Monitoring System</h3>
+                        <p>
+                            A web-based online exam anti-cheating and behavioral monitoring system with separate Student and Admin login roles hosted on Vercel.
+                        </p>
+                        <div class="tag-row">
+                            <span class="tag">HTML/CSS</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Vercel</span>
+                        </div>
+                    </figcaption>
+                </figure>
+
+                <figure class="gallery-card">
+                    <div class="gallery-img-box">
+                        <img src="https://placehold.co/640x400/112240/64ffda.png?text=Student+Records%0ACRUD+Management+System" alt="Student Records Management System CRUD application preview" class="gallery-img">
+                    </div>
+                    <figcaption class="gallery-caption">
+                        <p class="mono-date">Coursework Project &bull; 2026</p>
+                        <h3>Student Records Management System</h3>
+                        <p>
+                            A local CRUD web application built using PHP, HTML, CSS, MySQL, and XAMPP for managing student records efficiently.
+                        </p>
+                        <div class="tag-row">
+                            <span class="tag">PHP</span>
+                            <span class="tag">MySQL</span>
+                            <span class="tag">XAMPP</span>
+                        </div>
+                    </figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="contact" class="section container">
+            <div class="contact-header">
+                <p class="eyebrow">04. Contact</p>
+                <h2 class="contact-title">Get In Touch</h2>
+                <p class="section-intro centered">
+                    My inbox is always open. Whether you have an internship opportunity, a question, or just want to say hi, I'll try my best to get back to you!
+                </p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="card contact-info">
+                    <h3>Direct Contact</h3>
+                    <div class="info-group">
+                        <p class="info-label">Email</p>
+                        <a href="mailto:agadcarlcedric@gmail.com">agadcarlcedric@gmail.com</a>
+                    </div>
+                    <div class="info-group">
+                        <p class="info-label">Phone</p>
+                        <a href="tel:09472277085">09472277085</a>
+                    </div>
+                    <div class="info-group">
+                        <p class="info-label">Social Links</p>
+                        <ul class="social-list">
+                            <li>
+                                Facebook:
+                                <a href="https://www.facebook.com/carlcedric.agad.3?mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer">Carl Cedric</a>
+                            </li>
+                            <li>
+                                LinkedIn:
+                                <a href="https://www.linkedin.com/in/carl-cedric-agad-777a99338/" target="_blank" rel="noopener noreferrer">Carl Cedric Agad</a>
+                            </li>
+                            <li>
+                                GitHub:
+                                <a href="https://github.com/carlsuuu" target="_blank" rel="noopener noreferrer">carlsuuu</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="card contact-form-card">
+                    <h3>Send a Message</h3>
+                    <form id="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">Submit Message</button>
+                        <p id="form-status" class="form-status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="current-year">2026</span> Carl Cedric E. Agad. Built with HTML, CSS &amp; JavaScript.</p>
+            <a href="#home" class="footer-top-link">Back to Top &uarr;</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
